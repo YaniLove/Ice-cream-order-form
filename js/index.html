@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ice Cream Order</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div>
+      <form>
+        <div>
+          <lable for="name">Your Name:</lable>
+          <input id="name" type="text" name="name" placeholder="name" />
+        </div>
+        <br />
+
+        <div>
+          <label for="email">Email: </label>
+          <input
+            type="mail"
+            name="email"
+            id="email"
+            placeholder="Ex:96Code@gmail.com"
+            required
+          />
+        </div>
+        <br />
+
+        <div>
+          <label for="number">Phone number: </label>
+          <input
+            type="tel"
+            name="number"
+            id="number"
+            placeholder="(012)345-6789"
+            required
+          />
+        </div>
+        <br />
+
+        <div>
+          <lable for="flavor">Favorite flavor:</lable>
+          <select id="flavor" name="flavor" required>
+            <option value="">--Select flavor--</option>
+            <option value="chocolate">Chocolate</option>
+            <option value="vanilla">Vanilla</option>
+            <option value="strawberry">Strawberry</option>
+          </select>
+        </div>
+        <br />
+
+        <p>Cone & Cup</p>
+        <div>
+          <input type="radio" id="cone" name="cup-or-cone" value="cone" />
+          <label for="cone">Cone</label>
+        </div>
+
+        <div>
+          <input type="radio" id="cup" name="cup-or-cone" value="cup" />
+          <label for="cup">Cup</label>
+        </div>
+        <br />
+
+        <p>Toppings</p>
+        <div>
+          <input
+            type="checkbox"
+            id="sprinkles"
+            name="toppings"
+            value="sprinkles"
+          />
+          <label for="sprinkles">Sprinkles</label>
+        </div>
+
+        <div>
+          <input type="checkbox" id="fruit" name="toppings" value="fruit" />
+          <label for="fruit">Fruit</label>
+        </div>
+
+        <div>
+          <input
+            type="checkbox"
+            id="chocolate"
+            name="toppings"
+            value="chocolate"
+          />
+          <label for="chocolate">Chocolate</label>
+        </div>
+        <br />
+
+        <div>
+          <button type="submit button">Place Order</button>
+        </div>
+      </form>
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
